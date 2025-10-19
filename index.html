@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transformers Site</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+  <div id="main">
+    <div id="page1">
+      <div id="overlay">
+        <img src="wp2605667-wallpaper-optimus-prime.jpg" alt="" />
+      </div>
+      <div id="trams">
+        <h1>transformers prime</h1>
+      </div>
+      <div id="hover"></div>
+      <div id="shadow"></div>
+    </div>
+
+    <div id="page2">
+      <div id="fst">
+        <h1>This is not the end</h1>
+      </div>
+      <div id="strip1"><img src="auto.png" alt="" /></div>
+      <div id="strip2"><img src="desc.png" alt="" /></div>
+      <div id="videodiv">
+        <video autoplay loop muted preload="auto" src="Picsart_25-10-16_17-50-00-291.mp4"></video>
+      </div>
+      <div id="send">
+        <h1>but merely a new beginning</h1>
+      </div>
+    </div>
+    <div id="page3">
+
+
+      <div class="model-wrapper" id="optimus">
+        <h2>Optimus Prime</h2>
+        <model-viewer src="optimus_prime.glb" alt="Optimus Prime" auto-rotate camera-controls disable-zoom
+          shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+      </div>
+
+      <div class="model-wrapper" id="megatron">
+        <h2>Megatron</h2>
+        <model-viewer src="rigged_megatron_transformers_prime.glb" alt="Megatron" auto-rotate camera-controls
+          disable-zoom shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+      </div>
+
+      <div id="lockToggle">🔒 Click here to lock the page and experience the models</div>
+    </div>
+
+    <div id="page4">
+      <div id="heading">
+        <h1>Weapons</h1>
+      </div>
+      <div id="tools">
+        <div class="weapon-box">
+          <model-viewer src="the_forge_of_solus_prime_from_tfp.glb" alt="The Forge" auto-rotate camera-controls
+            disable-zoom shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+          <div class="weapon-name">The Forge</div>
+        </div>
+        <div class="weapon-box">
+          <model-viewer src="star_saber.glb" alt="Star Saber" auto-rotate camera-controls disable-zoom
+            shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+          <div class="weapon-name">Star Saber</div>
+        </div>
+        <div class="weapon-box">
+          <model-viewer src="dark_star_saber_from_tfp.glb" alt="Dark Star Saber" auto-rotate camera-controls
+            disable-zoom shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+          <div class="weapon-name">Dark Star Saber</div>
+        </div>
+        <div class="weapon-box">
+          <model-viewer src="brs_cannon_2.1.glb" alt="BRS Cannon" auto-rotate camera-controls disable-zoom
+            shadow-intensity="1" environment-image="neutral" exposure="1.2"></model-viewer>
+          <div class="weapon-name">BRS Cannon</div>
+        </div>
+      </div>
+    </div>
+    <div id="page5">
+      <h1>THEME SONG</h1>
+      <div id="music-player">
+        <button id="playBtn">▶ Play Music</button>
+        <button id="pauseBtn">⏸ Pause Music</button>
+      </div>
+
+      <div id="video-container">
+        <video id="randomVideo">
+          <source muted src="Transformers_ Prime _ S03 E04 _ कार्टून _ Hindi Kahaniya _ Cartoons(1080P_HD).mp4"
+            type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div id="subtitle"></div>
+    </div>
+    <div id="page6">
+      <p style="padding: 2rem; font-size: 1rem; line-height: 1.6; text-align: center;">
+        <strong>Disclaimer:</strong> This project is a fan-made, non-commercial website created purely for learning and
+        educational purposes.
+        All code, design, and 3D integration were done by the creator to practice web development.
+        <br><br>
+        The Transformers: Prime videos, music, characters, and models used in this project are the property of their
+        respective owners —
+        <em>Hasbro Studios</em> and <em>Takara Tomy</em>.
+        <br><br>
+        No copyright infringement is intended. This project is not affiliated with or endorsed by Hasbro or any official
+        Transformers entity.
+      </p>
+    </div>
+
+
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
